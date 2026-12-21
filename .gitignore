@@ -1,0 +1,5 @@
+data/raw/
+*.h5
+*.tif.gz
+.ipynb_checkpoints/
+__pycache__/
