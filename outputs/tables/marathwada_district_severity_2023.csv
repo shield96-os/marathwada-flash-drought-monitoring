@@ -1,0 +1,9 @@
+District,Aug_Rain_mm,Aug_Rain_Deficit_%,Max_9d_SWDI_Drop,Min_SWDI,Days_SWDI<=-3,Min_SM_Z,Days_SM_Z<=-1,FD_Onset_Adapted,Min_SIF_RCI,Min_VCI_%,VCI_Onset,Nov_PreHarvest_SWDI,Severity_Tier
+Jalna,51.2,-70.4,-4.04,-2.43,0,-2.86,72,2023-08-26,-2.08,45.9,,-2.52,Severe Flash Drought
+Beed,40.3,-68.9,-3.59,-2.6,0,-2.49,66,2023-08-29,-1.18,38.2,,-2.32,Severe Flash Drought
+Parbhani,55.6,-69.4,-4.22,-4.75,3,-2.47,57,2023-09-07,-1.56,29.1,,-2.86,Severe Flash Drought
+Chhatrapati Sambhajinagar,35.8,-76.7,-3.89,-1.88,0,-2.28,51,2023-08-29,-0.9,0.0,2023-08-13,-1.79,Severe Flash Drought
+Hingoli,71.5,-67.5,-4.42,-4.63,3,-2.07,12,,-1.05,0.0,2023-07-28,-2.08,Moderate Flash Drought
+Dharashiv,30.0,-75.1,-3.94,-0.63,0,-1.84,51,2023-09-22,-1.66,34.9,,-1.73,Severe Flash Drought
+Latur,43.8,-74.2,-5.67,1.52,0,-1.52,39,2023-09-22,-1.71,25.0,2023-07-12,-0.85,Moderate Flash Drought
+Nanded,81.0,-66.2,-5.09,-3.58,3,-1.47,3,,-1.17,0.0,2023-07-28,-0.91,Moderate Flash Drought
