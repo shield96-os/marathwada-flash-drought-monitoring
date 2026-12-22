@@ -94,7 +94,6 @@ Unlike conventional droughts that build slowly over months, **flash droughts** c
 * **2026 Late-Season Desiccation:** All **8 districts** reached **Severe Flash Drought** with **`66–114` days** at `SM Z ≤ -1.0` and pre-harvest (Nov 1–24) SWDI dropping to **`-4.58` to `-6.16`** (deepest in **Dharashiv `-6.16`**, **Beed `-5.95`**, and **Parbhani `-5.48`**). Because the sharpest VCI collapse occurred late in the season (Oct–Nov), `VCI_Onset` did not trigger two consecutive 16-day steps `≤ 35%` before Oct 31 even as `Min VCI` plunged to `6.8%` (Latur) and `10.0%` (Parbhani).
 
 ### 5. Regional & Spotlight District Time Series
-![Marathwada SWDI 2023 vs 2020](outputs/figures/district_comparison/marathwada/2023_vs_2020/2_swdi_2023_vs_2020.png)
 ![Beed VCI 2018 vs 2020](outputs/figures/district_comparison/beed/2018_vs_2020/6_vci_2018_vs_2020.png)
 ![Beed SWDI 2026 vs 2020](outputs/figures/district_comparison/beed/2026_vs_2020/2_swdi_2026_vs_2020.png)
 
