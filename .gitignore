@@ -4,3 +4,4 @@ data/raw/
 .ipynb_checkpoints/
 __pycache__/outputs/figures/comparisons/
 .dodsrc
+outputs/figures/comparisons/
